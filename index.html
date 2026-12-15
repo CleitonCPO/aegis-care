@@ -42,29 +42,14 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
     <!-- Inline critical font-face declarations to avoid render-blocking -->
     <style>
       /* Critical CSS - Inline font-face and essential styles */
-      @font-face {
-        font-family: 'Lora';
-        font-style: normal;
-        font-weight: 400 700;
-        font-display: swap;
-        src: url(https://fonts.gstatic.com/s/lora/v35/0QI6MX1D_JOuGQbT0gvTJPa787weuyJGmKxemMeZ.woff2) format('woff2');
-        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-      }
-      @font-face {
-        font-family: 'Source Sans 3';
-        font-style: normal;
-        font-weight: 300 700;
-        font-display: swap;
-        src: url(https://fonts.gstatic.com/s/sourcesans3/v15/nwpBtKy2OAdR1K-IwhWudF-R9QMylBJAV3Bo8Ky462EM.woff2) format('woff2');
-        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-      }
       /* Critical layout styles to prevent CLS */
       :root {
-        --font-display: 'Lora', Georgia, serif;
-        --font-body: 'Source Sans 3', system-ui, sans-serif;
+        --font-display: 'Manrope', system-ui, sans-serif;
+        --font-body: 'Inter', system-ui, sans-serif;
       }
       body {
         font-family: var(--font-body);
@@ -81,22 +66,17 @@
       }
     </style>
     
-    <title>Cuidadores de Idosos em São Paulo | Aegis Care</title>
-    <meta name="description" content="Cuidadores de idosos selecionados e supervisionados por enfermeiro gerontólogo, em São Paulo. Escalas de 4h a 24h no lar, em internações, consultas e viagens.">
+    <title>Aegis Care | Enfermeiro para Curativos em Domicílio em São Paulo</title>
+    <meta name="description" content="Enfermeiro para avaliação de feridas e curativos domiciliares em São Paulo. Atendimento individualizado para adultos e idosos. Solicite seu orçamento.">
 
     <meta name="author" content="Aegis Care" />
-    <meta name="keywords" content="cuidador de idosos, cuidado domiciliar, cuidado domiciliar para idosos, cuidador de idosos zona leste sp, cuidador tatuapé, cuidador anália franco, cuidador vila prudente, agência de cuidadores, aegis care">
-    <meta name="geo.region" content="BR-SP" />
-    <meta name="geo.placename" content="São Paulo, Zona Leste" />
-    <meta name="geo.position" content="-23.5505;-46.6333" />
-    <meta name="ICBM" content="-23.5505, -46.6333" />
 
     
     
-    <meta property="og:title" content="Cuidadores de Idosos em São Paulo | Aegis Care" />
-    <meta property="og:description" content="Cuidadores de idosos selecionados e supervisionados por enfermeiro gerontólogo, em São Paulo. Escalas de 4h a 24h no lar, em internações, consultas e viagens." />
+    <meta property="og:title" content="Aegis Care | Enfermeiro para Curativos em Domicílio em São Paulo" />
+    <meta property="og:description" content="Enfermeiro para avaliação de feridas e curativos domiciliares em São Paulo. Atendimento individualizado para adultos e idosos. Solicite seu orçamento." />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://aegiscare.com.br/" data-rh="true" />
+    <meta property="og:url" content="https://www.aegiscare.com.br/" data-rh="true" />
     <meta property="og:image" content="https://www.aegiscare.com.br/og-aegis-care.jpg">
     <meta property="og:locale" content="pt_BR" />
     <meta property="og:site_name" content="Aegis Care">
@@ -107,8 +87,8 @@
     <meta name="google-site-verification" content="CaTbvgqKBHP3tqhe93WDfYb5sOMfx83LHPcrSnpWWgY" />
 
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Cuidadores de Idosos em São Paulo | Aegis Care" />
-    <meta name="twitter:description" content="Cuidadores de idosos selecionados e supervisionados por enfermeiro gerontólogo, em São Paulo. Escalas de 4h a 24h no lar, em internações, consultas e viagens." />
+    <meta name="twitter:title" content="Aegis Care | Enfermeiro para Curativos em Domicílio em São Paulo" />
+    <meta name="twitter:description" content="Enfermeiro para avaliação de feridas e curativos domiciliares em São Paulo. Atendimento individualizado para adultos e idosos. Solicite seu orçamento." />
     
     
     <meta name="twitter:image" content="https://www.aegiscare.com.br/og-aegis-care.jpg">
@@ -118,89 +98,230 @@
     
     <!-- Aegis Care, caregiver service and founder -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "LocalBusiness",
+      "@id": "https://www.aegiscare.com.br/#organization",
+      "name": "Aegis Care",
+      "url": "https://www.aegiscare.com.br/",
+      "description": "Enfermeiro para avaliação de feridas e curativos domiciliares em São Paulo. Atendimento individualizado para adultos e idosos. Solicite seu orçamento.",
+      "telephone": "+5511920067183",
+      "email": "contato@aegiscare.com.br",
+      "logo": "https://www.aegiscare.com.br/logo-aegis-care.png",
+      "areaServed": {
+        "@type": "City",
+        "name": "São Paulo"
+      },
+      "founder": {
+        "@id": "https://www.aegiscare.com.br/#cleiton-oliveira"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.aegiscare.com.br/#cleiton-oliveira",
+      "name": "Cleiton Oliveira",
+      "jobTitle": "Enfermeiro, fundador e CEO",
+      "worksFor": {
+        "@id": "https://www.aegiscare.com.br/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.aegiscare.com.br/#webpage",
+      "url": "https://www.aegiscare.com.br/",
+      "name": "Aegis Care | Enfermeiro para Curativos em Domicílio em São Paulo",
+      "description": "Enfermeiro para avaliação de feridas e curativos domiciliares em São Paulo. Atendimento individualizado para adultos e idosos. Solicite seu orçamento.",
+      "inLanguage": "pt-BR",
+      "about": {
+        "@id": "https://www.aegiscare.com.br/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.aegiscare.com.br/#faq",
+      "mainEntity": [
         {
-          "@type": "LocalBusiness",
-          "@id": "https://aegiscare.com.br/#organization",
-          "name": "Aegis Care",
-          "alternateName": "Aegis Care Cuidadores de Idosos",
-          "url": "https://aegiscare.com.br/",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://aegiscare.com.br/logo-aegis-care.png",
-            "caption": "Aegis Care"
-          },
-          "image": "https://aegiscare.com.br/logo-aegis-care.png",
-          "areaServed": {
-            "@type": "City",
-            "name": "São Paulo"
-          },
-          "email": "contato@aegiscare.com.br",
-          "telephone": "+5511920067183",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "R. Itapura, 254 - 290, Vila Gomes Cardim",
-            "addressLocality": "São Paulo",
-            "addressRegion": "SP",
-            "postalCode": "03310-000",
-            "addressCountry": "BR"
-          },
-          "sameAs": [
-            "https://www.instagram.com/aegis.care/"
-          ],
-          "founder": {
-            "@id": "https://aegiscare.com.br/#cleiton-oliveira"
-          },
-          "contactPoint": {
-            "@type": "ContactPoint",
-            "contactType": "customer service",
-            "telephone": "+5511920067183",
-            "email": "contato@aegiscare.com.br",
-            "areaServed": "BR",
-            "availableLanguage": [
-              "Portuguese"
-            ]
-          },
-          "description": "Cuidadores de idosos selecionados e supervisionados por enfermeiro gerontólogo, em São Paulo. Escalas de 4h a 24h no lar, em internações, consultas e viagens."
-        },
-        {
-          "@type": "Service",
-          "@id": "https://aegiscare.com.br/#service-cuidadores",
-          "name": "Cuidadores de idosos com supervisão de enfermagem",
-          "description": "Cuidadores de idosos selecionados e supervisionados por enfermeiro gerontólogo, em São Paulo. Escalas de 4h a 24h no lar, em internações, consultas e viagens.",
-          "url": "https://aegiscare.com.br/servicos",
-          "provider": {
-            "@id": "https://aegiscare.com.br/#organization"
-          },
-          "areaServed": {
-            "@type": "City",
-            "name": "São Paulo"
+          "@type": "Question",
+          "name": "A Aegis Care realiza curativos em domicílio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. Realizamos avaliação de feridas e curativos domiciliares em São Paulo. A disponibilidade é confirmada conforme o endereço, a necessidade e a agenda."
           }
         },
         {
-          "@type": "Person",
-          "@id": "https://aegiscare.com.br/#cleiton-oliveira",
-          "name": "Cleiton Oliveira",
-          "jobTitle": "Enfermeiro Gerontólogo, Responsável Técnico e Fundador",
-          "url": "https://aegiscare.com.br/fundador",
-          "worksFor": {
-            "@id": "https://aegiscare.com.br/#organization"
-          },
-          "knowsAbout": [
-            "Enfermagem gerontológica",
-            "Cuidado domiciliar de idosos",
-            "Gestão de equipes de cuidadores",
-            "Prontuário eletrônico e governança clínica"
-          ],
-          "hasCredential": {
-            "@type": "EducationalOccupationalCredential",
-            "credentialCategory": "Registro profissional COREN-SP e especialização em Gerontologia"
+          "@type": "Question",
+          "name": "Como funciona a avaliação de uma ferida?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O enfermeiro observa localização, dimensões, profundidade, tecidos, exsudato e pele ao redor, considerando também as informações clínicas da pessoa. A avaliação orienta o planejamento dos cuidados."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quais tipos de feridas são atendidos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Avaliamos lesões por pressão, úlceras venosas, feridas relacionadas ao diabetes e feridas cirúrgicas. A indicação dos cuidados depende da avaliação individual; quando necessário, orientamos o encaminhamento médico."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Preciso comprar os materiais do curativo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Os materiais necessários são definidos após conhecer a necessidade. A proposta informa os materiais previstos e o que está incluído antes da aprovação."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como é definido o valor do atendimento?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O orçamento considera a avaliação necessária, os cuidados, os materiais e o deslocamento previstos. Os valores são apresentados antes da aprovação, sem preço padronizado para todas as feridas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Posso solicitar apenas um curativo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim, você pode solicitar um atendimento pontual. O enfermeiro avalia a necessidade e orienta se há indicação de acompanhamento."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "A Aegis Care atende pessoas idosas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. Atendemos adultos e pessoas idosas que precisam de avaliação de feridas ou cuidados de enfermagem em casa, respeitando a autonomia e a história de cada pessoa."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como solicitar um orçamento?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Clique em SOLICITAR ORÇAMENTO para conversar no WhatsApp. Informe sua necessidade e o endereço de atendimento para consultar a disponibilidade e receber orientação sobre os próximos passos."
           }
         }
       ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.aegiscare.com.br/#service-1",
+      "name": "Avaliação de feridas",
+      "description": "Avaliação das características da ferida e das condições da pessoa para planejar os cuidados e os materiais necessários.",
+      "provider": {
+        "@id": "https://www.aegiscare.com.br/#organization"
+      },
+      "url": "https://www.aegiscare.com.br/#servicos",
+      "areaServed": {
+        "@type": "City",
+        "name": "São Paulo"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.aegiscare.com.br/#service-2",
+      "name": "Curativos domiciliares",
+      "description": "Curativos realizados por enfermeiro em casa, com escolha de coberturas e orientações conforme a avaliação individual.",
+      "provider": {
+        "@id": "https://www.aegiscare.com.br/#organization"
+      },
+      "url": "https://www.aegiscare.com.br/#servicos",
+      "areaServed": {
+        "@type": "City",
+        "name": "São Paulo"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.aegiscare.com.br/#service-3",
+      "name": "Lesões por pressão",
+      "description": "Avaliação da lesão, cuidado com a pele e orientações para reduzir a pressão na região, conforme as necessidades identificadas.",
+      "provider": {
+        "@id": "https://www.aegiscare.com.br/#organization"
+      },
+      "url": "https://www.aegiscare.com.br/#servicos",
+      "areaServed": {
+        "@type": "City",
+        "name": "São Paulo"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.aegiscare.com.br/#service-4",
+      "name": "Úlceras venosas",
+      "description": "Avaliação e curativos para lesões relacionadas à circulação venosa, com planejamento conforme as condições clínicas.",
+      "provider": {
+        "@id": "https://www.aegiscare.com.br/#organization"
+      },
+      "url": "https://www.aegiscare.com.br/#servicos",
+      "areaServed": {
+        "@type": "City",
+        "name": "São Paulo"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.aegiscare.com.br/#service-5",
+      "name": "Feridas relacionadas ao diabetes",
+      "description": "Avaliação da ferida e cuidados locais, com atenção a sinais que exigem encaminhamento e acompanhamento médico.",
+      "provider": {
+        "@id": "https://www.aegiscare.com.br/#organization"
+      },
+      "url": "https://www.aegiscare.com.br/#servicos",
+      "areaServed": {
+        "@type": "City",
+        "name": "São Paulo"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.aegiscare.com.br/#service-6",
+      "name": "Feridas cirúrgicas",
+      "description": "Cuidados com a ferida após cirurgia, respeitando as orientações da equipe responsável e observando sua evolução.",
+      "provider": {
+        "@id": "https://www.aegiscare.com.br/#organization"
+      },
+      "url": "https://www.aegiscare.com.br/#servicos",
+      "areaServed": {
+        "@type": "City",
+        "name": "São Paulo"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.aegiscare.com.br/#service-7",
+      "name": "Cuidados com estomias",
+      "description": "Orientação e cuidados com colostomias e outras estomias, incluindo atenção à pele ao redor e aos dispositivos utilizados.",
+      "provider": {
+        "@id": "https://www.aegiscare.com.br/#organization"
+      },
+      "url": "https://www.aegiscare.com.br/#servicos",
+      "areaServed": {
+        "@type": "City",
+        "name": "São Paulo"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.aegiscare.com.br/#service-8",
+      "name": "Outros procedimentos de enfermagem",
+      "description": "Consulte a disponibilidade. A realização depende da avaliação e das condições técnicas e regulatórias de cada atendimento.",
+      "provider": {
+        "@id": "https://www.aegiscare.com.br/#organization"
+      },
+      "url": "https://www.aegiscare.com.br/#servicos",
+      "areaServed": {
+        "@type": "City",
+        "name": "São Paulo"
+      }
     }
+  ]
+}
     </script>
   </head>
 

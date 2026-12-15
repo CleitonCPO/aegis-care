@@ -23,7 +23,7 @@ export const isCampaignVisit = (): boolean => {
 };
 
 // A escolha vale só enquanto a página está aberta: toda atualização pergunta de novo.
-let currentRegion: Region | null = null;
+let currentRegion: Region = "SP";
 try {
   localStorage.removeItem(STORAGE_KEY);
 } catch {
@@ -32,9 +32,9 @@ try {
 
 export const getStoredRegion = (): Region | null => currentRegion;
 
-export const setStoredRegion = (region: Region) => {
-  currentRegion = region;
-  window.dispatchEvent(new CustomEvent(EVENT, { detail: region }));
+export const setStoredRegion = (_region: Region) => {
+  currentRegion = "SP";
+  window.dispatchEvent(new CustomEvent(EVENT, { detail: "SP" }));
 };
 
 export const useRegion = () => {
@@ -58,13 +58,12 @@ export const useRegion = () => {
 };
 
 /**
- * Returns the WhatsApp link for the current region.
- * Minas Gerais users always get the MG link.
+ * Preserves each service's message and the São Paulo contact.
+ * Legacy region selections must not change contact routing.
  */
 export const useWhatsAppLink = () => {
-  const { region } = useRegion();
   return useCallback(
-    (defaultUrl: string) => (region === "MG" ? MG_WHATSAPP_URL : defaultUrl),
-    [region]
+    (defaultUrl: string) => defaultUrl,
+    []
   );
 };

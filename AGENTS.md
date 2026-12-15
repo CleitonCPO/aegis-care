@@ -8,5 +8,8 @@ Use the service overview catalog for the Services hub and its structured data, g
 Load the Academy homepage band as a deferred section inside the shared scroll-reveal wrapper, using its own semantic palette and external course link to keep the brand distinct without affecting contact routing.
 Academy photo movement is a one-shot CSS transform triggered by the shared scroll reveal, with responsive WebP sources and reduced-motion fallback to avoid extra observers and continuous mobile animation.
 Point canonical, og:url, sitemap, robots and structured-data URLs at the site's own public origin (currently https://aegiscare.com.br), never at the project preview host, so search engines attribute content to the real domain.
-The region gate covers the page until a region is chosen, so automated UI checks must dismiss it (choose São Paulo) before interacting with anything beneath it.
+Do not mount a region gate; preserve service-specific WhatsApp links and normalize legacy region selections to the active contact, so visitors access the page immediately.
 Keep one sitewide LocalBusiness JSON-LD identity linked to the founder and caregiver service so metadata does not publish conflicting business facts.
+
+The approved nursing relaunch renders only the homepage and the existing privacy page; redirect legacy routes to the homepage and omit them from discovery to avoid advertising retired services.
+Keep the nursing service catalog, FAQ answers and quote URL in one shared data module; generate static FAQ and service JSON-LD from that data so search descriptions match visible content.

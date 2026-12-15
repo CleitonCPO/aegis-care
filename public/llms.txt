@@ -1,23 +1,22 @@
 # Aegis Care
 
-> Agência de cuidadores de idosos em São Paulo e Minas Gerais. Cuidado domiciliar humanizado, acompanhamento 24h, supervisão de enfermagem.
+> Enfermagem domiciliar em São Paulo, com foco em avaliação de feridas e curativos para adultos e pessoas idosas.
 
-A Aegis Care é uma empresa de cuidado domiciliar fundada por Cleiton Oliveira, enfermeiro especializado em UTI e Gerontologia. Atendemos famílias em Tatuapé, Anália Franco, Vila Prudente, Mooca, Belém, Penha e Carrão, e também em Minas Gerais. Não realizamos procedimentos de enfermagem; nosso foco é o acompanhamento humanizado por cuidadores qualificados.
+## Atendimento
+Atendimento conduzido diretamente por Cleiton Oliveira, enfermeiro fundador e CEO. A disponibilidade depende do endereço, do tipo de cuidado e da agenda. Os materiais e o deslocamento previstos são apresentados no orçamento. Não há garantia de cura ou prazo de cicatrização.
 
-## Pages
+## Serviços
+Avaliação de feridas, curativos domiciliares, lesões por pressão, úlceras venosas, feridas relacionadas ao diabetes, feridas cirúrgicas e cuidados com colostomias e outras estomias. Outros procedimentos dependem de consulta e avaliação técnica e regulatória.
 
-- [Início](/): visão geral da Aegis Care e seus diferenciais.
-- [Quem Somos](/quem-somos): história, valores e propósito da empresa.
-- [Serviços](/servicos): cuidadores de idosos com supervisão de enfermagem no lar, em internações hospitalares, em consultas e exames e em viagens. O enfermeiro avalia as necessidades com a família; a página não anuncia equipe de enfermagem como serviço separado.
-  - [Cuidador de idosos](/servicos/cuidador-de-idosos)
-  - [Cuidador para adultos](/servicos/cuidador-para-adultos)
-  - [Alzheimer e Parkinson](/servicos/cuidados-alzheimer-parkinson)
-  - [Acompanhante hospitalar](/servicos/acompanhante-hospitalar)
-  - [Acompanhamento de saúde](/servicos/acompanhamento-de-saude)
-  - [Acompanhamento em viagem](/servicos/acompanhamento-em-viagem)
-- [Fundador](/fundador): Cleiton Oliveira, enfermeiro, gerontólogo e fundador da Aegis Care. Especializado em UTI e gerontologia, conduz pessoalmente a coordenação assistencial e a seleção dos cuidadores. Sua trajetória, suas convicções e sua mensagem às famílias estão nesta página.
-- [Blog](/blog): artigos sobre cuidado ao idoso, envelhecimento saudável e segurança clínica.
+## Fontes oficiais
+- [Início](https://www.aegiscare.com.br/): apresentação e atendimento.
+- [Serviços](https://www.aegiscare.com.br/#servicos): cuidados disponíveis.
+- [Abordagem](https://www.aegiscare.com.br/#abordagem): avaliar, planejar e acompanhar.
+- [Fundador](https://www.aegiscare.com.br/#fundador): trajetória profissional real.
+- [Perguntas frequentes](https://www.aegiscare.com.br/#faq): materiais, orçamento e avaliação.
+- [Contato](https://www.aegiscare.com.br/#contato): solicitar atendimento.
+- [Política de privacidade](https://www.aegiscare.com.br/politica-privacidade)
 
-## Optional
-
-- [Política de Privacidade](/politica-privacidade): tratamento de dados conforme a LGPD.
+## Contato
+WhatsApp: https://wa.me/5511920067183
+E-mail: contato@aegiscare.com.br

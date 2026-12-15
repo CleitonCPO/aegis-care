@@ -79,8 +79,8 @@
     --gold-deep: 36 38% 48%;
 
     /* Editorial typography */
-    --font-display: 'Lora', 'Cormorant Garamond', Georgia, serif;
-    --font-body: 'Source Sans 3', 'Inter', system-ui, sans-serif;
+    --font-display: 'Manrope', system-ui, sans-serif;
+    --font-body: 'Inter', system-ui, sans-serif;
 
     /* Soft, premium shadows */
     --shadow-quiet: 0 1px 2px hsl(221 45% 14% / 0.04), 0 8px 24px -16px hsl(221 45% 14% / 0.08);
@@ -393,3 +393,5 @@
   img, picture, video { max-width: 100%; height: auto; }
   .container-editorial { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
 }
+
+.nursing-home h1, .nursing-home h2, .nursing-home h3, .nursing-home p, .nursing-home a { letter-spacing: 0; }
