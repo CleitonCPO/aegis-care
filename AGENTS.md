@@ -18,3 +18,5 @@ Contact forms prepare a WhatsApp message locally, require consent and never stor
 Use nursingArticles as the educational blog catalog and cite public health guidance; keep articles informational rather than individual treatment instructions.
 
 Use the quiet editorial nursing identity in global CSS and NursingShared for all active routes; share typography, concise page introductions and contact controls so pages remain cohesive.
+Use NursingPhoto in NursingShared for institutional photographs with reserved aspect ratios and CSS zoom tied to the shared scroll reveal; this keeps image motion lightweight and reduced-motion safe.
+Reuse the existing testimonial carousel for nursing pages with historical context and relevant excerpts; never imply past caregiver feedback specifically reviews wound treatment.

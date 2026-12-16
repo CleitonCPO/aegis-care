@@ -34,3 +34,6 @@
 
 - [x] Reformular estética e estrutura visual das páginas, reduzir textos e substituir a fotografia de abertura
 - [x] Retirar convites de recrutamento e verificar navegação e WhatsApp no celular e computador
+
+- [x] Enriquecer Quem somos com fotos, texto legível, relatos existentes e entradas suaves de imagens
+- [x] Alinhar as tonalidades do site às cores do logotipo e verificar celular e computador
