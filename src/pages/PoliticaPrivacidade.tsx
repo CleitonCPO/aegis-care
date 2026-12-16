@@ -13,11 +13,11 @@ const PoliticaPrivacidade = () => {
           name="description" 
           content="Política de Privacidade da Aegis Care conforme a LGPD. Saiba como coletamos, armazenamos e protegemos seus dados pessoais."
         />
-        <link rel="canonical" href="https://aegiscare.com.br/politica-privacidade" />
+        <link rel="canonical" href="https://www.aegiscare.com.br/politica-privacidade" />
         <meta property="og:title" content="Política de Privacidade | Aegis Care" />
         <meta property="og:description" content="Política de Privacidade da Aegis Care conforme a LGPD: como coletamos, armazenamos e protegemos seus dados." />
         <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://aegiscare.com.br/politica-privacidade" />
+        <meta property="og:url" content="https://www.aegiscare.com.br/politica-privacidade" />
       </Helmet>
 
       <div className="min-h-screen bg-background">
@@ -57,6 +57,7 @@ const PoliticaPrivacidade = () => {
                   <li>Número de telefone</li>
                   <li>Mensagens enviadas através de formulários de contato</li>
                 </ul>
+                <p>O formulário de contato prepara uma mensagem no seu navegador e abre o WhatsApp apenas quando você escolhe continuar. Você confere a mensagem e confirma o envio no aplicativo. Esses campos não são armazenados pelo formulário do site. Evite incluir documentos ou informações sensíveis nessa primeira conversa.</p>
 
                 <h3>1.2 Dados coletados automaticamente</h3>
                 <p>Ao navegar em nosso site, podemos coletar automaticamente:</p>

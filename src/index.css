@@ -10,7 +10,7 @@
 @layer base {
   :root {
     /* Backgrounds — off-white, bege suave */
-    --background: 36 30% 97%;          /* off-white */
+    --background: 0 0% 100%;
     --foreground: 221 45% 14%;         /* deep navy text */
 
     --card: 0 0% 100%;
@@ -28,7 +28,7 @@
     --secondary-foreground: 36 33% 97%;
 
     /* Muted — Bege suave / cinza elegante */
-    --muted: 35 25% 93%;
+    --muted: 160 16% 96%;
     --muted-foreground: 220 12% 42%;
 
     /* Accent — Turquesa #40EDD0 (strategic highlights ONLY) */
@@ -38,8 +38,8 @@
     --destructive: 0 70% 45%;
     --destructive-foreground: 36 33% 97%;
 
-    --border: 35 18% 88%;
-    --input: 35 18% 88%;
+    --border: 160 12% 86%;
+    --input: 160 12% 80%;
     --ring: 221 55% 20%;
 
     --radius: 0.5rem;
@@ -56,9 +56,9 @@
     --emerald-foreground: 0 0% 100%;
     --care-surface: 160 22% 96%;
     --care-accent: 157 46% 74%;
-    --whatsapp: 142 71% 49%;
+    --whatsapp: 145 66% 31%;
     --whatsapp-foreground: 0 0% 100%;
-    --whatsapp-deep: 145 72% 39%;
+    --whatsapp-deep: 145 66% 25%;
     --academy: 216 96% 21%;
     --academy-foreground: 0 0% 100%;
     --academy-teal: 187 100% 29%;
@@ -120,14 +120,14 @@
     font-family: var(--font-display);
     color: hsl(var(--navy-deep));
     font-weight: 500;
-    letter-spacing: -0.02em;
+    letter-spacing: 0;
     line-height: 1.15;
   }
 
-  h1 { letter-spacing: -0.035em; font-weight: 500; }
-  h2 { letter-spacing: -0.025em; }
+  h1 { letter-spacing: 0; font-weight: 500; }
+  h2 { letter-spacing: 0; }
 
-  p { letter-spacing: 0.003em; }
+  p { letter-spacing: 0; }
 
   img { max-width: 100%; height: auto; }
 
@@ -395,3 +395,12 @@
 }
 
 .nursing-home h1, .nursing-home h2, .nursing-home h3, .nursing-home p, .nursing-home a { letter-spacing: 0; }
+.nursing-site { letter-spacing: 0; }
+.nursing-site .eyebrow { letter-spacing: 0; }
+.nursing-site p { text-align: justify; }
+.nursing-hero { min-height: clamp(600px, 80svh, 780px); padding-top: 76px; }
+@media (max-width: 639px) {
+  .nursing-hero { min-height: 660px; }
+  .nursing-hero h1 { font-size: 36px; }
+  .nursing-hero .care-photo-overlay { background: linear-gradient(90deg, hsl(var(--petroleum) / .94), hsl(var(--petroleum) / .77)); }
+}

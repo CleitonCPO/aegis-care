@@ -1,4 +1,11 @@
 export const nursingQuoteUrl = `https://wa.me/5511920067183?text=${encodeURIComponent("Olá! Acessei o site da Aegis Care e gostaria de solicitar um orçamento para atendimento de enfermagem domiciliar.")}`;
+export const serviceRegions = ["São Paulo capital", "ABC", "Grande São Paulo"];
+export const founderCredentials = ["Enfermeiro", "Especialista em Gerontologia", "Pós-graduado em Feridas e Curativos"];
+export const careSteps = [
+  { title: "Avaliação na sua casa", text: "Conhecemos você, avaliamos a ferida e entendemos suas necessidades." },
+  { title: "Um plano para o seu cuidado", text: "Na primeira avaliação, definimos a frequência dos curativos, as visitas e as orientações necessárias." },
+  { title: "Cuidado e acompanhamento", text: "Realizamos os curativos e reavaliamos o plano conforme a evolução e a necessidade de cada pessoa." },
+];
 export const nursingServices = [
   { title: "Avaliação de feridas", text: "Avaliação das características da ferida e das condições da pessoa para planejar os cuidados e os materiais necessários." },
   { title: "Curativos domiciliares", text: "Curativos realizados por enfermeiro em casa, com escolha de coberturas e orientações conforme a avaliação individual." },
@@ -10,7 +17,9 @@ export const nursingServices = [
   { title: "Outros procedimentos de enfermagem", text: "Consulte a disponibilidade. A realização depende da avaliação e das condições técnicas e regulatórias de cada atendimento." },
 ];
 export const nursingFaqs = [
-  { question: "A Aegis Care realiza curativos em domicílio?", answer: "Sim. Realizamos avaliação de feridas e curativos domiciliares em São Paulo. A disponibilidade é confirmada conforme o endereço, a necessidade e a agenda." },
+  { question: "Onde a Aegis Care atende?", answer: "Atendemos São Paulo capital, ABC e Grande São Paulo. O foco é a casa do paciente. Também podemos atender em hospitais e residenciais, conforme disponibilidade e autorização da instituição. Confirmamos o atendimento pelo endereço e pela agenda." },
+  { question: "Como funcionam as visitas e a frequência dos curativos?", answer: "As visitas são acordadas conforme a necessidade de cada pessoa. Na primeira avaliação, elaboramos o plano de atendimento: a frequência dos curativos, quantas visitas são necessárias e as orientações para os cuidados entre os atendimentos. Esse plano é reavaliado conforme a evolução." },
+  { question: "Quem realiza os curativos?", answer: "Os curativos são realizados por enfermeiro. O cuidado é conduzido por Cleiton Oliveira, enfermeiro, especialista em Gerontologia e pós-graduado em Feridas e Curativos." },
   { question: "Como funciona a avaliação de uma ferida?", answer: "O enfermeiro observa localização, dimensões, profundidade, tecidos, exsudato e pele ao redor, considerando também as informações clínicas da pessoa. A avaliação orienta o planejamento dos cuidados." },
   { question: "Quais tipos de feridas são atendidos?", answer: "Avaliamos lesões por pressão, úlceras venosas, feridas relacionadas ao diabetes e feridas cirúrgicas. A indicação dos cuidados depende da avaliação individual; quando necessário, orientamos o encaminhamento médico." },
   { question: "Preciso comprar os materiais do curativo?", answer: "Os materiais necessários são definidos após conhecer a necessidade. A proposta informa os materiais previstos e o que está incluído antes da aprovação." },

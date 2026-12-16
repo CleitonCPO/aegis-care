@@ -11,5 +11,8 @@ Point canonical, og:url, sitemap, robots and structured-data URLs at the site's 
 Do not mount a region gate; preserve service-specific WhatsApp links and normalize legacy region selections to the active contact, so visitors access the page immediately.
 Keep one sitewide LocalBusiness JSON-LD identity linked to the founder and caregiver service so metadata does not publish conflicting business facts.
 
-The approved nursing relaunch renders only the homepage and the existing privacy page; redirect legacy routes to the homepage and omit them from discovery to avoid advertising retired services.
+The nursing website uses dedicated Home, About, Differences, Blog, FAQ and Contact routes plus privacy; keep homepage previews concise and route institutional navigation to real pages to avoid a long single-page experience. Redirect retired caregiver routes to Home and unknown blog articles to the Blog index.
 Keep the nursing service catalog, FAQ answers and quote URL in one shared data module; generate static FAQ and service JSON-LD from that data so search descriptions match visible content.
+Use NursingShared for page layout, quote buttons, founder preview and FAQ rendering, and siteNavigation for menu destinations so route labels and repeated care facts stay consistent.
+Contact forms prepare a WhatsApp message locally, require consent and never store clinical input or send form values to analytics; the visitor confirms sending in WhatsApp to retain control of disclosure.
+Use nursingArticles as the educational blog catalog and cite public health guidance; keep articles informational rather than individual treatment instructions.
