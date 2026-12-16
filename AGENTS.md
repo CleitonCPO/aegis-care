@@ -16,3 +16,5 @@ Keep the nursing service catalog, FAQ answers and quote URL in one shared data m
 Use NursingShared for page layout, quote buttons, founder preview and FAQ rendering, and siteNavigation for menu destinations so route labels and repeated care facts stay consistent.
 Contact forms prepare a WhatsApp message locally, require consent and never store clinical input or send form values to analytics; the visitor confirms sending in WhatsApp to retain control of disclosure.
 Use nursingArticles as the educational blog catalog and cite public health guidance; keep articles informational rather than individual treatment instructions.
+
+Use the quiet editorial nursing identity in global CSS and NursingShared for all active routes; share typography, concise page introductions and contact controls so pages remain cohesive.

@@ -62,24 +62,7 @@ const ContactSection = () => {
             </a>
           </div>
 
-          <div className="lg:col-span-5">
-            <div className="border border-border p-10 lg:p-12 bg-[hsl(var(--cream))]">
-              <span className="eyebrow-gold eyebrow mb-6 block">Carreira</span>
-              <h3 className="font-display text-2xl md:text-[1.7rem] text-foreground mb-6 leading-tight">
-                Faça parte de uma equipe que entende cuidar como um ofício.
-              </h3>
-              <p className="text-muted-foreground leading-[1.8] mb-8 prose-justified">
-                Buscamos profissionais sensíveis, técnicos e comprometidos com a excelência
-                assistencial. Envie o seu currículo para conhecermos a sua trajetória.
-              </p>
-              <a
-                href="mailto:contato@aegiscare.com.br?subject=Quero%20fazer%20parte%20da%20equipe%20Aegis%20Care&body=Ol%C3%A1%2C%20gostaria%20de%20fazer%20parte%20da%20equipe%20Aegis%20Care.%20Segue%20em%20anexo%20meu%20curr%C3%ADculo."
-                className="inline-flex items-center gap-3 text-[hsl(var(--navy-deep))] font-medium text-xs tracking-[0.25em] uppercase border-b border-[hsl(var(--gold))] pb-1 hover:text-[hsl(var(--teal-deep))] transition-colors"
-              >
-                Enviar currículo
-              </a>
-            </div>
-          </div>
+
         </div>
       </div>
     </section>

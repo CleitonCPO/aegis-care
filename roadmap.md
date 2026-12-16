@@ -31,3 +31,6 @@
 - [x] Retirar a escolha por Minas Gerais e direcionar contatos para São Paulo
 
 - [x] Verificar navegação entre páginas, formulário para WhatsApp e apresentação no celular e computador
+
+- [x] Reformular estética e estrutura visual das páginas, reduzir textos e substituir a fotografia de abertura
+- [x] Retirar convites de recrutamento e verificar navegação e WhatsApp no celular e computador

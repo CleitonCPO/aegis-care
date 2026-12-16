@@ -11,10 +11,10 @@
   :root {
     /* Backgrounds — off-white, bege suave */
     --background: 0 0% 100%;
-    --foreground: 221 45% 14%;         /* deep navy text */
+    --foreground: 158 19% 19%;         /* deep navy text */
 
     --card: 0 0% 100%;
-    --card-foreground: 221 45% 14%;
+    --card-foreground: 158 19% 19%;
 
     --popover: 0 0% 100%;
     --popover-foreground: 221 45% 14%;
@@ -29,7 +29,7 @@
 
     /* Muted — Bege suave / cinza elegante */
     --muted: 160 16% 96%;
-    --muted-foreground: 220 12% 42%;
+    --muted-foreground: 155 7% 40%;
 
     /* Accent — Turquesa #40EDD0 (strategic highlights ONLY) */
     --accent: 169 84% 59%;
@@ -38,7 +38,7 @@
     --destructive: 0 70% 45%;
     --destructive-foreground: 36 33% 97%;
 
-    --border: 160 12% 86%;
+    --border: 150 10% 87%;
     --input: 160 12% 80%;
     --ring: 221 55% 20%;
 
@@ -50,15 +50,15 @@
     --teal-deep: 192 63% 33%;     /* #1F7087 */
     --teal: 182 47% 45%;          /* #3BA6AA */
     --turquoise: 169 84% 59%;     /* #40EDD0 */
-    --petroleum: 195 65% 19%;
+    --petroleum: 158 23% 19%;
     --petroleum-foreground: 180 20% 98%;
-    --emerald: 157 52% 30%;
+    --emerald: 158 25% 29%;
     --emerald-foreground: 0 0% 100%;
-    --care-surface: 160 22% 96%;
-    --care-accent: 157 46% 74%;
-    --whatsapp: 145 66% 31%;
+    --care-surface: 150 12% 96%;
+    --care-accent: 145 24% 78%;
+    --whatsapp: 158 35% 27%;
     --whatsapp-foreground: 0 0% 100%;
-    --whatsapp-deep: 145 66% 25%;
+    --whatsapp-deep: 158 35% 21%;
     --academy: 216 96% 21%;
     --academy-foreground: 0 0% 100%;
     --academy-teal: 187 100% 29%;
@@ -79,8 +79,8 @@
     --gold-deep: 36 38% 48%;
 
     /* Editorial typography */
-    --font-display: 'Manrope', system-ui, sans-serif;
-    --font-body: 'Inter', system-ui, sans-serif;
+    --font-display: 'Georgia', 'Times New Roman', serif;
+    --font-body: 'DM Sans', system-ui, sans-serif;
 
     /* Soft, premium shadows */
     --shadow-quiet: 0 1px 2px hsl(221 45% 14% / 0.04), 0 8px 24px -16px hsl(221 45% 14% / 0.08);
@@ -403,4 +403,46 @@
   .nursing-hero { min-height: 660px; }
   .nursing-hero h1 { font-size: 36px; }
   .nursing-hero .care-photo-overlay { background: linear-gradient(90deg, hsl(var(--petroleum) / .94), hsl(var(--petroleum) / .77)); }
+}
+
+/* Quiet editorial nursing identity */
+:root {
+  --care-detail: 17 29% 46%;
+  --care-hero-veil: linear-gradient(90deg, hsl(var(--background)) 0%, hsl(var(--background) / .98) 30%, hsl(var(--background) / .87) 43%, hsl(var(--background) / .12) 68%, transparent 100%);
+}
+.nursing-site { font-family: var(--font-body); }
+.nursing-site h1, .nursing-site h2, .nursing-site h3 { color: hsl(var(--petroleum)); font-weight: 400; }
+.nursing-site .eyebrow { color: hsl(var(--emerald)); font-size: 11px; font-weight: 500; letter-spacing: 0; }
+.nursing-site .container-editorial { max-width: 1280px; }
+.care-editorial-hero { min-height: min(710px, 83svh); padding: 145px 0 70px; }
+.care-editorial-photo { position: absolute; inset: 0 0 0 36%; z-index: -2; }
+.care-editorial-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 53%; }
+.care-editorial-veil { position: absolute; inset: 0; z-index: -1; background: var(--care-hero-veil); }
+.care-editorial-hero h1 { font-size: 64px; line-height: 1.08; }
+.care-editorial-hero h1 em { color: hsl(var(--emerald)); font-weight: 400; }
+.care-section { padding: 64px 0; }
+.care-page-intro { padding: 145px 0 46px; border-bottom: 1px solid hsl(var(--border)); background: hsl(var(--care-surface)); }
+.care-page-intro h1 { font-size: 54px; line-height: 1.1; }
+.care-page-intro p { max-width: 540px; font-size: 16px; }
+.care-service-item { border-top: 1px solid hsl(var(--border)); padding: 22px 0; display: flex; gap: 18px; align-items: flex-start; }
+.care-service-item h3 { font-size: 24px; }
+.care-service-item p { font-size: 13px; line-height: 1.7; }
+.care-service-item .service-number { font-size: 11px; padding-top: 6px; color: hsl(var(--care-detail)); }
+.care-founder-photo { aspect-ratio: 4/5; max-height: 370px; width: 100%; object-fit: cover; object-position: center top; }
+.care-story-link { display: inline-flex; align-items: center; gap: 14px; border-bottom: 1px solid hsl(var(--gold)); padding-bottom: 8px; font-size: 12px; color: hsl(var(--petroleum)); }
+.care-site-footer { background: hsl(var(--care-surface)); }
+.care-site-footer h2 { font-size: 20px; }
+.nursing-site .bg-petroleum h2, .nursing-site .bg-petroleum h3 { color: hsl(var(--petroleum-foreground)); }
+.nursing-site .bg-petroleum p { color: hsl(var(--petroleum-foreground) / .85); }
+.nursing-site [data-scroll-reveal] { transition-duration: 850ms; }
+@media (max-width: 767px) {
+ .care-editorial-hero { min-height: 690px; padding: 115px 0 265px; }
+ .care-editorial-hero h1 { font-size: 42px; }
+ .care-editorial-photo { inset: 290px 0 0 0; }
+ .care-editorial-photo img { object-position: center 47%; }
+ .care-editorial-veil { background: linear-gradient(180deg, hsl(var(--background)) 0%, hsl(var(--background)) 45%, hsl(var(--background) / .65) 64%, hsl(var(--background) / .04) 80%); }
+ .care-section { padding: 44px 0; }
+ .care-page-intro { padding: 115px 0 35px; }
+ .care-page-intro h1 { font-size: 40px; }
+ .care-founder-photo { max-height: 350px; }
 }
