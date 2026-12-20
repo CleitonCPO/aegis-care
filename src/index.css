@@ -410,9 +410,9 @@
   --care-detail: 39 47% 42%;
   --care-hero-veil: linear-gradient(90deg, hsl(var(--background)) 0%, hsl(var(--background) / .98) 30%, hsl(var(--background) / .87) 43%, hsl(var(--background) / .12) 68%, transparent 100%);
 }
-.nursing-site { font-family: var(--font-body); }
+.nursing-site { font-family: var(--font-body); font-size: 17px; }
 .nursing-site h1, .nursing-site h2, .nursing-site h3 { color: hsl(var(--petroleum)); font-weight: 400; }
-.nursing-site .eyebrow { color: hsl(var(--emerald)); font-size: 11px; font-weight: 500; letter-spacing: 0; }
+.nursing-site .eyebrow { color: hsl(var(--emerald)); font-size: 14px; font-weight: 500; letter-spacing: 0; }
 .nursing-site .container-editorial { max-width: 1280px; }
 .care-editorial-hero { min-height: min(710px, 83svh); padding: 145px 0 70px; }
 .care-editorial-photo { position: absolute; inset: 0 0 0 40%; z-index: -2; }
@@ -423,13 +423,13 @@
 .care-section { padding: 64px 0; }
 .care-page-intro { padding: 145px 0 46px; border-bottom: 1px solid hsl(var(--border)); background: hsl(var(--care-surface)); }
 .care-page-intro h1 { font-size: 54px; line-height: 1.1; }
-.care-page-intro p { max-width: 540px; font-size: 16px; }
+.care-page-intro p { max-width: 620px; font-size: 18px; }
 .care-service-item { border-top: 1px solid hsl(var(--border)); padding: 22px 0; display: flex; gap: 18px; align-items: flex-start; }
 .care-service-item h3 { font-size: 24px; }
-.care-service-item p { font-size: 13px; line-height: 1.7; }
+.care-service-item p { font-size: 17px; line-height: 1.75; }
 .care-service-item .service-number { font-size: 11px; padding-top: 6px; color: hsl(var(--care-detail)); }
 .care-founder-photo { aspect-ratio: 4/5; max-height: 370px; width: 100%; object-fit: cover; object-position: center top; }
-.care-story-link { display: inline-flex; align-items: center; gap: 14px; border-bottom: 1px solid hsl(var(--gold)); padding-bottom: 8px; font-size: 12px; color: hsl(var(--petroleum)); }
+.care-story-link { display: inline-flex; align-items: center; gap: 14px; border-bottom: 1px solid hsl(var(--gold)); padding-bottom: 8px; font-size: 14px; color: hsl(var(--petroleum)); }
 .care-site-footer { background: hsl(var(--care-surface)); }
 .care-site-footer h2 { font-size: 20px; }
 .nursing-site .bg-petroleum h2, .nursing-site .bg-petroleum h3 { color: hsl(var(--petroleum-foreground)); }
@@ -443,8 +443,8 @@
 .care-value-item .care-image-frame { aspect-ratio: 4/3; }
 .care-value-item:last-child img { object-position: center 22%; }
 .care-about .care-page-intro p { font-size: 20px; }
-.care-about #fundador p { font-size: 16px; }
-.care-about #fundador ul { font-size: 14px; }
+.care-about #fundador p { font-size: 18px; }
+.care-about #fundador ul { font-size: 16px; }
 .care-about .care-page-intro { border-bottom: 2px solid hsl(var(--care-accent)); }
 @media (hover: hover) and (pointer: fine) {
  .care-image-frame.scroll-reveal-visible:hover img { transform: scale(1.035); }
@@ -470,4 +470,17 @@
 @media (prefers-reduced-motion: no-preference) {
  .care-editorial-photo img { animation: care-photo-arrival 1600ms var(--ease-premium) both; }
  @keyframes care-photo-arrival { from { transform: scale(1.045); } to { transform: scale(1); } }
+}
+
+/* Comfortable reading across the shared nursing pages. */
+@layer utilities {
+ .nursing-site .text-xs, .nursing-site .text-\[11px\] { font-size: 14px; line-height: 1.6; }
+ .nursing-site .text-sm { font-size: 16px; line-height: 1.7; }
+ .nursing-site .text-base { font-size: 17px; line-height: 1.75; }
+ .nursing-site main p:not(.eyebrow) { font-size: 17px; line-height: 1.75; }
+ .nursing-site input:not([type="checkbox"]), .nursing-site select, .nursing-site textarea { font-size: 16px; }
+ .nursing-site header nav a { font-size: 16px; }
+ @media (min-width: 768px) {
+  .nursing-site main p:not(.eyebrow), .nursing-site .text-base { font-size: 18px; }
+ }
 }
