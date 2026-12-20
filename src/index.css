@@ -415,8 +415,8 @@
 .nursing-site .eyebrow { color: hsl(var(--emerald)); font-size: 11px; font-weight: 500; letter-spacing: 0; }
 .nursing-site .container-editorial { max-width: 1280px; }
 .care-editorial-hero { min-height: min(710px, 83svh); padding: 145px 0 70px; }
-.care-editorial-photo { position: absolute; inset: 0 0 0 36%; z-index: -2; }
-.care-editorial-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 53%; }
+.care-editorial-photo { position: absolute; inset: 0 0 0 40%; z-index: -2; }
+.care-editorial-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 60% center; }
 .care-editorial-veil { position: absolute; inset: 0; z-index: -1; background: var(--care-hero-veil); }
 .care-editorial-hero h1 { font-size: 64px; line-height: 1.08; }
 .care-editorial-hero h1 em { color: hsl(var(--emerald)); font-weight: 400; }
@@ -453,13 +453,21 @@
  .care-image-frame img, .care-image-frame.scroll-reveal-visible:hover img { transform: none; transition: none; }
 }
 @media (max-width: 767px) {
- .care-editorial-hero { min-height: 690px; padding: 115px 0 265px; }
+ .care-editorial-hero { min-height: 800px; padding: 115px 0 340px; }
  .care-editorial-hero h1 { font-size: 42px; }
- .care-editorial-photo { inset: 290px 0 0 0; }
+ .care-editorial-photo { inset: 445px 0 0 0; }
  .care-editorial-photo img { object-position: center 47%; }
- .care-editorial-veil { background: linear-gradient(180deg, hsl(var(--background)) 0%, hsl(var(--background)) 45%, hsl(var(--background) / .65) 64%, hsl(var(--background) / .04) 80%); }
+ .care-editorial-veil { background: linear-gradient(180deg, hsl(var(--background)) 0%, hsl(var(--background)) 54%, hsl(var(--background) / .15) 66%, transparent 77%); }
  .care-section { padding: 44px 0; }
  .care-page-intro { padding: 115px 0 35px; }
  .care-page-intro h1 { font-size: 40px; }
  .care-founder-photo { max-height: 350px; }
+}
+
+.care-treatment-card { border-bottom: 1px solid hsl(var(--border)); padding-bottom: 24px; }
+.care-treatment-card .care-image-frame { aspect-ratio: 16/10; }
+.care-blog-photo { aspect-ratio: 16/9; }
+@media (prefers-reduced-motion: no-preference) {
+ .care-editorial-photo img { animation: care-photo-arrival 1600ms var(--ease-premium) both; }
+ @keyframes care-photo-arrival { from { transform: scale(1.045); } to { transform: scale(1); } }
 }

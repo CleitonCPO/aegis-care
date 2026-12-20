@@ -22,7 +22,7 @@ const ScrollReveal = ({ children }: { children: ReactNode }) => {
 
     const register = () => {
       root.querySelectorAll<HTMLElement>("h2, h3, p, picture, .eyebrow, a").forEach((element) => {
-        if (tracked.has(element) || element.closest("[data-section-loading]")) return;
+        if (tracked.has(element) || element.closest("[data-section-loading], .care-editorial-hero")) return;
         // Avoid nested entrances, which compound opacity and movement.
         if (element.parentElement?.closest("[data-scroll-reveal]")) return;
         tracked.add(element);

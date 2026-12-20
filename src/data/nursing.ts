@@ -28,3 +28,12 @@ export const nursingFaqs = [
   { question: "A Aegis Care atende pessoas idosas?", answer: "Sim. Atendemos adultos e pessoas idosas que precisam de avaliação de feridas ou cuidados de enfermagem em casa, respeitando a autonomia e a história de cada pessoa." },
   { question: "Como solicitar um orçamento?", answer: "Clique em SOLICITAR ORÇAMENTO para conversar no WhatsApp. Informe sua necessidade e o endereço de atendimento para consultar a disponibilidade e receber orientação sobre os próximos passos." },
 ];
+
+export const laserTherapy = {
+ title: "Laserterapia no cuidado de feridas",
+ text: "A fotobiomodulação utiliza luz de baixa intensidade como recurso complementar ao cuidado de feridas. A indicação e os parâmetros dependem da avaliação individual por profissional capacitado.",
+ caution: "Não substitui os curativos, o controle das causas da ferida ou o acompanhamento médico quando necessário. Não há garantia de cicatrização nem prazo igual para todas as pessoas.",
+ availability: "Consulte a indicação e a disponibilidade com a Aegis Care antes de agendar.",
+ source: "https://www.cofen.gov.br/resolucao-cofen-no-787-de-21-de-agosto-de-2025/",
+};
+nursingFaqs.push({ question: "O que é a laserterapia no cuidado de feridas?", answer: `${laserTherapy.text} ${laserTherapy.caution} ${laserTherapy.availability}` });

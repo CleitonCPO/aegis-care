@@ -22,8 +22,17 @@ function PageScroll() {
   useEffect(() => {
     if (!hash) window.scrollTo({ top: 0, behavior: "instant" });
     else {
-      const timer = window.setTimeout(() => document.getElementById(hash.slice(1))?.scrollIntoView({ behavior: "auto" }), 100);
-      return () => window.clearTimeout(timer);
+      let frame = 0;
+      const scrollToTarget = () => {
+        const target = document.getElementById(hash.slice(1));
+        if (!target) return;
+        observer.disconnect();
+        frame = window.requestAnimationFrame(() => target.scrollIntoView({ behavior: "auto", block: "start" }));
+      };
+      const observer = new MutationObserver(scrollToTarget);
+      observer.observe(document.body, { childList: true, subtree: true });
+      scrollToTarget();
+      return () => { observer.disconnect(); window.cancelAnimationFrame(frame); };
     }
   }, [pathname, hash]);
   return null;

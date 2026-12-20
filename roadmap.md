@@ -37,3 +37,6 @@
 
 - [x] Enriquecer Quem somos com fotos, texto legível, relatos existentes e entradas suaves de imagens
 - [x] Alinhar as tonalidades do site às cores do logotipo e verificar celular e computador
+
+- [x] Substituir a abertura por enfermagem realizando curativo, ampliar imagens nas páginas e verificar movimentos suaves
+- [x] Organizar serviços e explicar laserterapia com fontes profissionais, sem afirmar disponibilidade não confirmada

@@ -1,10 +1,14 @@
-import comfort from "@/assets/about-aegis-premium-optimized.webp";
+import { nursingMedia } from "@/data/nursingMedia";
 import diabetes from "@/assets/blog/diabetes-cuidado-idoso-domiciliar.jpg";
 import home from "@/assets/hero-elderly-care-optimized.webp";
-import care from "@/assets/servicos/enfermagem-domiciliar.jpg";
 
 export const nursingArticles = [
-  { slug: "curativos-em-casa-como-funciona", title: "Curativos em casa: como funciona o atendimento?", category: "Cuidado domiciliar", image: comfort, summary: "Da primeira avaliação ao acompanhamento, entenda como o cuidado chega até você.", sections: [
+  { slug: "laserterapia-feridas-fotobiomodulacao", title: "Laserterapia em feridas: o que é e quando pode ser considerada", category: "Recursos complementares", image: nursingMedia.supplies, summary: "Entenda a fotobiomodulação e por que a indicação depende da avaliação profissional.", sections: [
+    { title: "Um recurso complementar, não um curativo", text: "A laserterapia de baixa intensidade é uma forma de fotobiomodulação: utiliza luz como recurso terapêutico complementar no cuidado de lesões. Não é um procedimento para cortar ou queimar tecidos e não substitui a avaliação de enfermagem." },
+    { title: "A indicação é individual", text: "O profissional avalia as características da ferida, as condições clínicas e a pertinência do recurso. Os parâmetros, a frequência e os cuidados de segurança precisam ser definidos por profissional capacitado, conforme o equipamento e o plano de cuidado." },
+    { title: "O cuidado continua além da aplicação", text: "Curativos, orientações, controle das causas da ferida e acompanhamento médico quando necessário continuam importantes. Não há garantia de cura ou prazo de cicatrização. Consulte a Aegis Care sobre indicação e disponibilidade antes de agendar." },
+  ], source: { title: "Cofen: Resolução 787/2025 sobre lesões cutâneas", url: "https://www.cofen.gov.br/resolucao-cofen-no-787-de-21-de-agosto-de-2025/" } },
+  { slug: "curativos-em-casa-como-funciona", title: "Curativos em casa: como funciona o atendimento?", category: "Cuidado domiciliar", image: nursingMedia.treatment, summary: "Da primeira avaliação ao acompanhamento, entenda como o cuidado chega até você.", sections: [
     { title: "O cuidado começa pela avaliação", text: "Antes de escolher uma cobertura, o enfermeiro avalia a ferida, as condições de saúde e as necessidades da pessoa. Também escuta o paciente e a família para entender a rotina e os cuidados já realizados." },
     { title: "Uma frequência definida para cada pessoa", text: "Na primeira avaliação, é elaborado um plano de atendimento. A frequência das visitas e dos curativos é acordada conforme a necessidade, não por uma quantidade fixa igual para todos. O plano pode mudar quando a evolução da ferida indicar." },
     { title: "Materiais e orientações", text: "Os materiais e o que está incluído são combinados na proposta. A família recebe orientações para os intervalos entre as visitas. Não substitua coberturas ou aplique produtos por conta própria sem orientação profissional." },
@@ -19,7 +23,7 @@ export const nursingArticles = [
     { title: "Não trate uma ferida sozinho", text: "Evite receitas caseiras, retirada de tecidos ou uso de medicamentos sem orientação. Feridas nos pés de pessoas com diabetes precisam de avaliação clínica, incluindo a necessidade de acompanhamento médico." },
     { title: "Cuidado local e acompanhamento", text: "O enfermeiro avalia a ferida, orienta os cuidados locais e identifica sinais que exigem encaminhamento. Febre, secreção, escurecimento da pele ou piora rápida justificam avaliação médica sem demora." },
   ], source: { title: "Ministério da Saúde: Diabetes", url: "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/d/diabetes" } },
-  { slug: "ferida-cirurgica-apos-alta", title: "Ferida cirúrgica: cuidados depois da alta", category: "Após a cirurgia", image: care, summary: "Orientação clara ajuda a organizar a recuperação e reconhecer sinais de alerta.", sections: [
+  { slug: "ferida-cirurgica-apos-alta", title: "Ferida cirúrgica: cuidados depois da alta", category: "Após a cirurgia", image: nursingMedia.supplies, summary: "Orientação clara ajuda a organizar a recuperação e reconhecer sinais de alerta.", sections: [
     { title: "Siga as orientações da equipe cirúrgica", text: "O cuidado depende da cirurgia, da ferida e das condições de saúde. Mantenha as recomendações recebidas na alta e esclareça dúvidas com a equipe responsável. Não retire pontos ou modifique o curativo sem orientação." },
     { title: "O que merece atenção", text: "Abertura da incisão, aumento de dor, vermelhidão, secreção ou febre exigem contato com a equipe de saúde. Em caso de sangramento importante ou piora do estado geral, procure atendimento de urgência." },
     { title: "Como o atendimento em casa pode ajudar", text: "O enfermeiro pode avaliar a ferida e realizar curativos conforme as necessidades e as orientações da equipe responsável. A proposta define o cuidado e a frequência das visitas, permitindo organizar a rotina com a família." },
