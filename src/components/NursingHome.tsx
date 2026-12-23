@@ -1,32 +1,35 @@
 import { Link } from "react-router-dom";
-import { ArrowUpRight, MapPin, Check } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { ArrowUpRight, MapPin, HeartHandshake } from "lucide-react";
 import ScrollReveal from "@/components/ScrollReveal";
-import { NursingQuote, NursingHeading, NursingFounder, NursingClosing, NursingFaq, NursingPhoto } from "@/components/NursingShared";
-import { careSteps, nursingServices, laserTherapy } from "@/data/nursing";
+import { NursingQuote, NursingHeading, NursingFounder, NursingClosing, NursingFaq, NursingCareExplorer, NursingJourney } from "@/components/NursingShared";
 import { nursingMedia } from "@/data/nursingMedia";
+import TestimonialsSection from "@/components/TestimonialsSection";
 
 export default function NursingHome() {
- const featured = nursingServices.slice(0, 6);
  return <>
-  <section id="inicio" className="care-editorial-hero relative isolate overflow-hidden bg-background">
-   <picture className="care-editorial-photo"><source type="image/webp" srcSet={`${nursingMedia.treatmentMobile} 640w, ${nursingMedia.treatment} 1280w`} sizes="(min-width: 768px) 60vw, 100vw" /><img src={nursingMedia.treatment} alt="Imagem ilustrativa de enfermeiro realizando um curativo na perna de uma paciente em casa" width={1536} height={1024} {...{ fetchpriority: "high" }} decoding="async" /></picture>
-   <div className="care-editorial-veil" />
-   <div className="container-editorial"><div className="max-w-xl">
-    <p className="eyebrow mb-5">AEGIS CARE · ENFERMAGEM DOMICILIAR</p>
-    <h1 className="mb-6">Tratamento de feridas.<br /><em>No conforto<br className="hidden md:block" /> da sua casa.</em></h1>
-    <p className="text-muted-foreground text-sm md:text-base leading-relaxed max-w-sm mb-7">Não é preciso sair de casa para receber cuidado. Levamos avaliação, curativos e orientação até você.</p>
-    <div className="flex flex-wrap gap-4 items-center"><NursingQuote className="px-5" /><Button asChild variant="link" className="px-0 text-xs text-petroleum"><Link to="/diferenciais">NOSSA FORMA DE CUIDAR<ArrowUpRight /></Link></Button></div>
-   </div></div>
+  <section id="inicio" className="renew-hero relative isolate">
+   <div className="container-editorial renew-hero-grid">
+    <div className="renew-hero-copy">
+     <p className="eyebrow renew-arrival">ENFERMAGEM E CURATIVOS EM CASA</p>
+     <h1 className="renew-arrival">Você não precisa<br className="hidden lg:block" /> cuidar dessa ferida<br className="hidden lg:block" /> <em>sozinho.</em></h1>
+     <p className="renew-hero-description renew-arrival">A preocupação com a ferida não precisa tomar conta da sua casa. Um enfermeiro vai até você, avalia, realiza o curativo e orienta os próximos cuidados.</p>
+     <div className="renew-arrival"><NursingQuote /><Link to="/diferenciais#cuidados" className="renew-secondary-link">Conheça nossos cuidados <ArrowUpRight className="size-4" /></Link></div>
+     <div className="renew-hero-location renew-arrival"><MapPin className="size-4 shrink-0" /><span>São Paulo capital, ABC e Grande São Paulo</span></div>
+    </div>
+    <div className="renew-hero-visual">
+     <picture><source type="image/webp" srcSet={`${nursingMedia.careMobile} 640w, ${nursingMedia.care} 1152w`} sizes="(min-width: 1024px) 46vw, (min-width: 768px) 48vw, 90vw" /><img src={nursingMedia.care} alt="Imagem ilustrativa de um enfermeiro realizando curativo na perna de uma pessoa idosa em casa" width={1152} height={1440} {...{ fetchpriority: "high" }} decoding="async" /></picture>
+     <div className="renew-photo-caption"><HeartHandshake strokeWidth={1.3} className="size-7 shrink-0" /><span>Tratar a ferida.<br /><strong>Acolher quem sente.</strong></span></div>
+     <span className="renew-photo-note">Fotografia ilustrativa</span>
+    </div>
+   </div>
   </section>
-  <div className="border-y border-border bg-care-surface"><div className="container-editorial flex flex-col md:flex-row items-start md:items-center justify-between gap-3 py-5 text-xs"><span className="flex items-center gap-2 text-emerald"><MapPin className="size-4" />São Paulo capital · ABC · Grande São Paulo</span><span className="text-muted-foreground">Para adultos e pessoas idosas. Perto de quem importa.</span></div></div>
+  <div className="renew-promise-strip"><div className="container-editorial"><span>Avaliação individual</span><span>Curativos por enfermeiro</span><span>Orientação para a família</span></div></div>
   <ScrollReveal>
-   <section id="servicos" className="care-section scroll-mt-28"><div className="container-editorial"><div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-9"><NursingHeading eyebrow="AVALIAÇÃO, CURATIVOS E ACOMPANHAMENTO" title="Cada ferida precisa de um olhar. Cada pessoa, também." /><Link to="/diferenciais#cuidados" className="care-story-link shrink-0">ENTENDA NOSSOS CUIDADOS<ArrowUpRight className="size-4" /></Link></div><div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-7">{featured.map((service,i)=><article className="care-treatment-card" key={service.title}><NursingPhoto src={i % 2 === 0 ? nursingMedia.treatment : nursingMedia.supplies} mobile={i % 2 === 0 ? nursingMedia.treatmentMobile : nursingMedia.suppliesMobile} alt={i % 2 === 0 ? "Imagem ilustrativa de atendimento de enfermagem para curativo em casa" : "Imagem ilustrativa da preparação de materiais para curativos"} /><div className="pt-5"><span className="eyebrow">0{i+1} · CUIDADO INDIVIDUAL</span><h3 className="text-2xl mt-3 mb-3">{service.title}</h3><p className="text-sm text-muted-foreground mb-5">{service.text}</p><NursingQuote service={service.title} className="w-full px-3" /></div></article>)}</div><p className="text-xs text-muted-foreground mt-5">Também orientamos cuidados com estomias. Imagens ilustrativas, sem exposição de pacientes reais.</p></div></section>
-   <section className="care-section bg-care-surface"><div className="container-editorial grid md:grid-cols-2 gap-8 lg:gap-16 items-center"><NursingPhoto src={nursingMedia.supplies} mobile={nursingMedia.suppliesMobile} alt="Imagem ilustrativa da organização de materiais para o cuidado de feridas" /><div><NursingHeading eyebrow="RECURSOS COMPLEMENTARES" title={laserTherapy.title} /><p className="text-muted-foreground text-sm mb-5">Luz de baixa intensidade que pode integrar o plano de cuidado, quando houver indicação profissional. Não substitui a avaliação nem os curativos.</p><p className="text-sm text-muted-foreground mb-6">{laserTherapy.availability}</p><Link to="/diferenciais#laserterapia" className="care-story-link">ENTENDA A LASERTERAPIA<ArrowUpRight className="size-4" /></Link></div></div></section>
-   <section className="care-section bg-care-surface"><div className="container-editorial"><div className="grid md:grid-cols-2 gap-8 items-start mb-9"><NursingHeading eyebrow="DO PRIMEIRO CONTATO AO CUIDADO" title="Um passo de cada vez. Com você." /><div className="text-sm text-muted-foreground"><p className="mb-5">Na primeira avaliação, combinamos as visitas, os curativos e as orientações. A frequência acompanha a sua necessidade.</p><Link to="/faq" className="care-story-link">TIRE SUAS DÚVIDAS<ArrowUpRight className="size-4" /></Link></div></div><ol className="grid md:grid-cols-3 gap-7">{careSteps.map((step,i)=><li key={step.title} className="border-t border-border pt-5"><span className="text-xs text-emerald">0{i+1}</span><h3 className="text-2xl my-3">{step.title}</h3><p className="text-muted-foreground text-sm">{["Vamos até você e avaliamos a ferida.","Definimos visitas, curativos e orientações.","Cuidamos e reavaliamos conforme a evolução."][i]}</p></li>)}</ol></div></section>
-   <section className="care-section"><div className="container-editorial grid md:grid-cols-2 gap-8 lg:gap-16"><NursingHeading eyebrow="A NOSSA ESSÊNCIA" title="A sua vida continua. O cuidado chega até ela." /><div><p className="text-muted-foreground text-sm mb-6">A Aegis Care nasceu para cuidar de pessoas onde elas se sentem bem. Com escuta, presença e respeito à rotina de cada casa.</p><ul className="space-y-3 mb-7 text-sm">{["No seu lar, perto de quem você ama","Orientação clara para você e sua família","Plano individual, sem rotina imposta"].map(item=><li key={item} className="flex gap-3 items-center"><Check className="size-4 text-emerald shrink-0" />{item}</li>)}</ul><Link to="/quem-somos" className="care-story-link">CONHEÇA A AEGIS CARE<ArrowUpRight className="size-4" /></Link></div></div></section>
+   <section id="servicos" className="care-section renew-services scroll-mt-28"><div className="container-editorial"><div className="renew-section-top"><NursingHeading eyebrow="O QUE VOCÊ PRECISA HOJE?" title="Não é só trocar um curativo. É saber como cuidar." /><p>Da primeira avaliação ao acompanhamento. Explore o cuidado que faz sentido para você.</p></div><NursingCareExplorer compact /><Link to="/diferenciais#cuidados" className="care-story-link mt-7">VER TODOS OS CUIDADOS<ArrowUpRight className="size-4" /></Link></div></section>
+   <NursingJourney />
    <NursingFounder />
-   <section className="care-section"><div className="container-editorial grid lg:grid-cols-12 gap-8 lg:gap-16"><div className="lg:col-span-4"><NursingHeading eyebrow="ANTES DE COMEÇAR" title="Mais clareza. Menos insegurança." /><Link to="/faq" className="care-story-link">TODAS AS PERGUNTAS<ArrowUpRight className="size-4" /></Link></div><div className="lg:col-span-8"><NursingFaq limit={3} /></div></div></section>
+   <TestimonialsSection nursing />
+   <section className="care-section bg-care-surface"><div className="container-editorial grid lg:grid-cols-12 gap-8 lg:gap-16"><div className="lg:col-span-4"><NursingHeading eyebrow="SEM DÚVIDAS NO CAMINHO" title="Antes de abrir a porta, vamos conversar." /><Link to="/faq" className="care-story-link">TODAS AS PERGUNTAS<ArrowUpRight className="size-4" /></Link></div><div className="lg:col-span-8"><NursingFaq limit={3} /></div></div></section>
    <NursingClosing />
   </ScrollReveal>
  </>;

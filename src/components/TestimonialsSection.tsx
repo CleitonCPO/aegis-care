@@ -130,7 +130,7 @@ const TestimonialsSection = ({ nursing = false }: { nursing?: boolean }) => {
         <Carousel opts={{ align: "start", loop: true, duration: reducedMotion ? 0 : 60 }} plugins={[autoplay.current]} setApi={setApi} className="w-full" aria-label="Relatos das famílias" onMouseEnter={() => autoplay.current.stop()} onMouseLeave={() => { if (!paused && !reducedMotion && inView && pageVisible) autoplay.current.play(); }} onFocusCapture={() => autoplay.current.stop()}>
           <CarouselContent className="-ml-6 md:-ml-10" aria-live={paused || reducedMotion ? "polite" : "off"}>
             {visibleTestimonials.map((t, index) => (
-              <CarouselItem key={index} className="pl-6 md:pl-10 basis-[88%] sm:basis-1/2 lg:basis-1/3">
+              <CarouselItem key={index} className={`pl-6 md:pl-10 basis-[88%] sm:basis-1/2 ${nursing ? "lg:basis-1/2" : "lg:basis-1/3"}`}>
                 <figure className="flex flex-col h-full border-t border-border pt-10">
                   <span aria-hidden="true" className="font-display text-5xl text-emerald leading-none mb-6">“</span>
                   <blockquote className="font-display text-lg md:text-xl text-foreground leading-[1.5] mb-8 flex-grow">
